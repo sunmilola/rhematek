@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact – Rhematek</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+<div class="site-wrapper">
+
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">
+          <div class="brand-mark-inner"></div>
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">Rhematek</div>
+          <div class="brand-tagline">Technology strategy & architecture</div>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <div class="nav-links">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="services.html" class="nav-link">Services</a>
+          <a href="industries.html" class="nav-link">Industries</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="nav-link active">Contact</a>
+        </div>
+        <div class="nav-cta">
+          <a href="contact.html" class="btn btn-outline">Book a conversation</a>
+          <a href="contact.html" class="btn btn-primary">Get in touch</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <div class="page-eyebrow">Contact</div>
+        <h1 class="page-title">Get in touch</h1>
+        <p class="page-lead">
+          Tell us a little about your situation, and we’ll get back to you to arrange a conversation.
+          There’s no obligation — this is simply an opportunity to explore whether we can help.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+
+        <form class="form">
+          <div class="form-row">
+            <label class="form-label" for="name">Name</label>
+            <input class="form-input" id="name" name="name" type="text" placeholder="Your full name">
+          </div>
+
+          <div class="form-row">
+            <label class="form-label" for="organisation">Organisation</label>
+            <input class="form-input" id="organisation" name="organisation" type="text" placeholder="The organisation you represent">
+          </div>
+
+          <div class="form-row">
+            <label class="form-label" for="email">Email</label>
+            <input class="form-input" id="email" name="email" type="email" placeholder="Where we can reach you">
+          </div>
+
+          <div class="form-row">
+            <label class="form-label" for="phone">Phone (optional)</label>
+            <input class="form-input" id="phone" name="phone" type="tel" placeholder="Include a number if you’d like us to call you">
+          </div>
+
+          <div class="form-row">
+            <label class="form-label" for="help">How can we help?</label>
+            <textarea class="form-textarea" id="help" name="help" placeholder="Briefly describe your context, challenges, or the project you have in mind"></textarea>
+          </div>
+
+          <div class="form-row">
+            <label class="form-label" for="contact-method">Preferred contact method</label>
+            <select class="form-select" id="contact-method" name="contact-method">
+              <option>Email</option>
+              <option>Phone</option>
+              <option>Either</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <button type="submit" class="btn btn-primary">Send message</button>
+          </div>
+          <div class="form-footer-note">
+            Thank you for getting in touch. We aim to respond within two working days.
+          </div>
+        </form>
+
+        <div>
+          <h2 class="section-title">Other ways to reach us</h2>
+          <p>
+            If you prefer, you can contact us directly using the details below.
+          </p>
+
+          <ul class="card-meta-list">
+            <li><strong>Email:</strong> info@rhematek.co.uk</li>
+            <li><strong>Location:</strong> Birmingham, United Kingdom</li>
+            <li><strong>Working hours:</strong> Monday–Friday, 9:00–17:30 (GMT)</li>
+          </ul>
+
+          <p>
+            If your query is time‑sensitive, please mention this in your message and we will do our best to respond quickly.
+          </p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Rhematek. All rights reserved.</div>
+      <div class="footer-links">
+        <span>Technology strategy, architecture, and delivery consulting</span>
+      </div>
+    </div>
+  </footer>
+</div>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
